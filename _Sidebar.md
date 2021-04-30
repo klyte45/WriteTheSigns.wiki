@@ -2,7 +2,6 @@
 - [Basics](Basics)
 - [Configuration Saving](Configuration-Saving)
 - [Workflow](Workflow)
-- [Community Submittions](Community-Submittions)
 - [Mod Integrations](Mod-Integrations)
 - [Text Spot XML](Text-Spot-XML)
     - [Attributes](Text-Spot-XML;-Root-attributes)

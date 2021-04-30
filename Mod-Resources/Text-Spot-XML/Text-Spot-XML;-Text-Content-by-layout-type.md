@@ -2,7 +2,10 @@
 | `textContent` value | Description |
 |:-----------------|--------------|
 | `Fixed` | A fixed text (set at `fixedText` field) |
-| `GameSprite` | Will try to display an asset by the value set at `spriteName` field from the game main sprite atlas. Visually shows error if fails. |
+| `GameSprite` | Will try to display an asset by the value set at `spriteName` field from the game main sprite atlas. Visually shows error if fails.|
+| `ParameterizedGameSprite` | [See details](Text-Spot-XML;-Text-Parameters) |
+| `ParameterizedGameSpriteIndexed` | Will slideshow images using parameters set at `AnimationSettings`. [See details](Text-Spot-XML;-Text-Parameters) |
+| `ParameterizedText` | [See details](Text-Spot-XML;-Text-Parameters) |
 | `OwnName` | The name of the building|
 | `NextStopLine` | The next station name (empty if it's the final line station) **(*)**  |
 | `PrevStopLine` | The previous station name **(*)** |
@@ -22,8 +25,9 @@ Platform and line relative configurations requires the building to have a public
 |:-----------------|--------------|
 | `Fixed` | A fixed text (set at `fixedText` field) |
 | `GameSprite` | Will try to display an asset by the value set at `spriteName` field from the game main sprite atlas. Visually shows error if fails. |
-| `ParameterizedGameSprite` | An image from a instance parameter, will try on parameter index at slot set in `parameterIdx` |
-| `ParameterizedGameSpriteIndexed` | Get all images from the instance parameters that resolves in actual images. Will slideshow them using parameters set at `AnimationSettings` |
+| `ParameterizedGameSprite` | [See details](Text-Spot-XML;-Text-Parameters) |
+| `ParameterizedGameSpriteIndexed` | Will slideshow images using parameters set at `AnimationSettings`. [See details](Text-Spot-XML;-Text-Parameters) |
+| `ParameterizedText` | [See details](Text-Spot-XML;-Text-Parameters) |
 | `StreetPrefix` | The street qualifier at instance's target set in `destinationReference`. Available if the street wasn't renamed manually or was set an automatic qualifier extractor setting. (Ex: Street, Avenue) |
 | `StreetSuffix` | The street own name at instance's target set in `destinationReference`, without qualifier. Full street name if renamed manually and wasn't set an automatic qualifier extractor setting.  |
 | `StreetNameComplete` | The full street name at instance's target set in `destinationReference`, with qualifier |
@@ -32,7 +36,6 @@ Platform and line relative configurations requires the building to have a public
 | `Park` | The special area (Park, Campus, etc) that contains instance's target set in `destinationReference` |
 | `DistrictOrPark` | Try getting special area or district at instance's target set in `destinationReference`, *district have priority if not 0* |
 | `ParkOrDistrict` | Try getting special area or district at tinstance's target set in `destinationReference`, *the special area have priority if not 0* |
-| `ParameterizedText` | Get the text from a instance parameter, will try on parameter index at slot set in `parameterIdx` |
 | `TimeTemperature` | Display time & temperature animation slides. Control animation details in the `AnimationSettings` element|
 
 ## Corner Signs

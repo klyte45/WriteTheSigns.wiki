@@ -10,18 +10,7 @@
 |`segmentPosition`|`0.000` to `1.000`| Position relative of lenght of the path, being `0.000` the middle of the start node and `1.000` the middle of end node. Intermediate values will follow the segment curve format.|
 
 # Element `TextParameters`
-This element contains the instance parameter slots that can be addressed by [Prop layout](Prop-Layout). Images values shall be prefixed by `IMG_` (the prefix will not be considered to get the real name of target image sprite).
-
-***Note!*** The Target Segments are bounded only in a savegame, so differently of the Text Parameters, they cannot be exported.
-
-## SubElement `ValueContainer`
-| **Field**|**Valid values**| **Description** |
-|:---------|:-------:|-----------------|
-|`id`| integer | The parameter slot id. The UI in game only show slots from 0 to 9, but any value can be valid in XML|
-
-### Sub-SubElement `Value`
-The content in this element will be read as the value of the parameter.
-
+See [the specific page about it](Text-Spot-XML;-Text-Parameters)
 
 # Elements `position`, `scale` and `rotation`
 

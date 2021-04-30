@@ -12,16 +12,7 @@
 | `suffix`                                  |free text| This value will be concatenated after the text result from `textContent` resolution. Text results only. |
 | `textContent`                             |Depends on type|  The source of the text that will be used. The available options vary by layout type. See specific content at bottom to check the valid values.|
 | `destinationReference`                    |`Self`<BR>`Target1`<BR>`Target2`<BR>`Target3`<BR>`Target4`| Represents which segment will be referenced for some features, like street name and district.|
-| `parameterIdx`                            |integer `0` to `10`| Used to get parameterized text and image from prop layouts instances. |
 | `fixedText`                               |free text| The text to display if `textContent` is `Fixed` |
-| `spriteName`                              |free text| The name of the sprite that shall be show when `textContent` is `GameSprite`|
+| `spriteName`                              |free text| The name of the sprite that shall be show when `textContent` is `GameSprite`. It uses the same pattern from image parameters protocols (`image://` and `assetImage://`). [See Details.](Text-Spot-XML;-Text-Parameters#The%20special%20parameter%20values)|
 
-# Text tags (`fixedText`, `suffix` and `prefix` attributes)
-
-Use this tags to have special features enabled: 
-
-| **Tag**                          | **Value**                               |  **Example**                       | **Description** |
-|:--------------------------------:|:---------------------------------------:|:----------------------------------:|-----------------|
-| color                            | <color {color:`RRGGBB`}>{content}</color>|`<color FFFF00>text in yellow</color>`| Changes the text color for that content|
-| sprite                           | <sprite {spriteName}>                   |`<sprite ChirperHovered>`             | Display a sprite in the ingame sprite atlas. Text color used as tint. <br> You can add new content using Klyte's Framework. |
-| k45symbol                        | <k45Symbol {spriteName},{spriteColor},{textToWrite>| `<k45Symbol K45_PentagonIcon,FFFFFF,270>`| Displays a sprite with a text inside.<BR>The text position is defined by the borders of the sprite, described in its info. <br> Any sprite in ingame texture atlas can be used. You can add content using Klyte's Framework. |
+Also, there are extra root attributes used to [configure text parameters](Text-Spot-XML;-Text-Parameters). See details there.
