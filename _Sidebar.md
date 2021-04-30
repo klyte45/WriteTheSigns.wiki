@@ -11,6 +11,7 @@
     - [`<MultiItemSettings>`](Text-Spot-XML;-Element-MultiItemSettings)
     - [`<PlacingSettings>`](Text-Spot-XML;-Element-PlacingSettings)
     - [`textContent` by layout type](Text-Spot-XML;-Text-Content-by-layout-type)
+    - [Text parameters](Text-Spot-XML;-Text-Parameters)
 - Text grouping layouts
     - [Prop Layouts](Prop-Layout)
     - [Vehicle Layouts](Vehicle-Layout)
